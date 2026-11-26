@@ -1,0 +1,106 @@
+name: Build FPV Drone Addon
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "FPV_Drone_BP/**"
+      - "FPV_Drone_RP/**"
+      - ".github/workflows/build-addon.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Validate manifests and build addon
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          import zipfile
+          from pathlib import Path
+
+          root = Path.cwd()
+          bp = root / "FPV_Drone_BP"
+          rp = root / "FPV_Drone_RP"
+          dist = root / "dist"
+          dist.mkdir(exist_ok=True)
+
+          def validate_pack(pack_dir, expected_type):
+              manifest_path = pack_dir / "manifest.json"
+              if not manifest_path.is_file():
+                  raise SystemExit(f"Missing manifest: {manifest_path}")
+
+              with manifest_path.open(encoding="utf-8") as f:
+                  manifest = json.load(f)
+
+              modules = manifest.get("modules", [])
+              if not any(module.get("type") == expected_type for module in modules):
+                  raise SystemExit(
+                      f"{manifest_path}: expected module type '{expected_type}'"
+                  )
+
+              for module in modules:
+                  entry = module.get("entry")
+                  if entry and not (pack_dir / entry).is_file():
+                      raise SystemExit(f"Missing script entry: {pack_dir / entry}")
+
+              return manifest
+
+          bp_manifest = validate_pack(bp, "data")
+          rp_manifest = validate_pack(rp, "resources")
+
+          bp_header = bp_manifest.get("header", {})
+          rp_header = rp_manifest.get("header", {})
+          bp_dependencies = bp_manifest.get("dependencies", [])
+
+          rp_uuid = rp_header.get("uuid")
+          if not any(dep.get("uuid") == rp_uuid for dep in bp_dependencies):
+              raise SystemExit("BP manifest does not depend on the RP UUID")
+
+          def make_mcpack(source_dir, output_path):
+              with zipfile.ZipFile(output_path, "w", zipfile.ZIP_DEFLATED) as archive:
+                  for file_path in sorted(source_dir.rglob("*")):
+                      if file_path.is_file():
+                          archive.write(file_path, file_path.relative_to(source_dir))
+
+          bp_file = dist / "FPV_Drone_BP.mcpack"
+          rp_file = dist / "FPV_Drone_RP.mcpack"
+          addon_file = dist / "FPV_Drone_Expanded_Edition.mcaddon"
+
+          make_mcpack(bp, bp_file)
+          make_mcpack(rp, rp_file)
+
+          with zipfile.ZipFile(addon_file, "w", zipfile.ZIP_DEFLATED) as archive:
+              archive.write(bp_file, bp_file.name)
+              archive.write(rp_file, rp_file.name)
+
+          print("Build completed:")
+          for path in (bp_file, rp_file, addon_file):
+              print(f"{path}: {path.stat().st_size} bytes")
+          PY
+
+      - name: Upload addon package
+        uses: actions/upload-artifact@v4
+        with:
+          name: FPV-Drone-Expanded-Edition
+          path: |
+            dist/FPV_Drone_Expanded_Edition.mcaddon
+            dist/FPV_Drone_BP.mcpack
+            dist/FPV_Drone_RP.mcpack
+          if-no-files-found: error
+          retention-days: 30
