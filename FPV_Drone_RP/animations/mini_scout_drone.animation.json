@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.fpv_mini_scout.rotors": {
+      "loop": true,
+      "bones": {
+        "rotor1": {
+          "rotation": [
+            0,
+            "query.anim_time * 4200",
+            0
+          ]
+        },
+        "rotor2": {
+          "rotation": [
+            0,
+            "query.anim_time * 4200",
+            0
+          ]
+        },
+        "rotor3": {
+          "rotation": [
+            0,
+            "query.anim_time * 4200",
+            0
+          ]
+        },
+        "rotor4": {
+          "rotation": [
+            0,
+            "query.anim_time * 4200",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

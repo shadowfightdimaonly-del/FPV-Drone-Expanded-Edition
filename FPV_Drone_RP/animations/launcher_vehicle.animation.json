@@ -1,0 +1,24 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.fpv_launcher_vehicle.aim": {
+      "loop": true,
+      "bones": {
+        "launcher_tubes": {
+          "rotation": [
+            0,
+            "query.property('fpv:tube_yaw')",
+            "-query.property('fpv:tube_pitch')"
+          ]
+        },
+        "vehicle": {
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

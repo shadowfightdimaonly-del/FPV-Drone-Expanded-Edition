@@ -1,0 +1,45 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "FPV Drone RP",
+    "description": "Models and textures for FPV Drone — motorcycle update for Bedrock 1.21.131",
+    "uuid": "ef474ad6-3946-47a5-8563-e0e8f5aca8c0",
+    "version": [
+      5,
+      35,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      130
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "3cf7394f-4607-4693-b32e-c7d03abafd55",
+      "version": [
+        5,
+        35,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "9addb818-0114-4e70-b6a3-646dcdabbf6a",
+      "version": [
+        5,
+        35,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Notion AI for Eathath"
+    ],
+    "product_type": "addon"
+  }
+}

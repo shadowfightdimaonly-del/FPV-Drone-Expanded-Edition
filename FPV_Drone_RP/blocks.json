@@ -1,0 +1,43 @@
+{
+  "format_version": [
+    1,
+    21,
+    0
+  ],
+  "fpv:round_barbed_wire": {
+    "sound": "metal"
+  },
+  "fpv:silo_constructor": {
+    "sound": "stone"
+  },
+  "fpv:silo_control_panel": {
+    "sound": "metal"
+  },
+  "fpv:drone_rack": {
+    "sound": "metal"
+  },
+  "fpv:radar": {
+    "sound": "metal"
+  },
+  "fpv:camp_constructor": {
+    "sound": "stone"
+  },
+  "fpv:camp_panel": {
+    "sound": "metal"
+  },
+  "fpv:aa_battery": {
+    "sound": "metal"
+  },
+  "fpv:emp_generator": {
+    "sound": "metal"
+  },
+  "fpv:dome_generator": {
+    "sound": "metal"
+  },
+  "fpv:interceptor": {
+    "sound": "metal"
+  },
+  "fpv:dome_glass": {
+    "sound": "glass"
+  }
+}

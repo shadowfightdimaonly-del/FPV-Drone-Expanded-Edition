@@ -1,0 +1,144 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "fpv.drone_motor": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/fpv/drone_motor",
+          "stream": true,
+          "volume": 1.0
+        }
+      ]
+    },
+    "fpv.drone_start": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/fpv/drone_start",
+          "stream": false,
+          "volume": 1.0
+        }
+      ]
+    },
+    "fpv.shahed_engine": {
+      "category": "neutral",
+      "max_distance": 250,
+      "sounds": [
+        {
+          "name": "sounds/shahed/shahed136_engine",
+          "stream": true,
+          "volume": 8.0
+        }
+      ]
+    },
+    "fpv.shahed_start": {
+      "category": "neutral",
+      "max_distance": 200,
+      "sounds": [
+        {
+          "name": "sounds/shahed/shahed136_start",
+          "volume": 8.0
+        }
+      ]
+    },
+    "fpv.shahed_end": {
+      "category": "neutral",
+      "max_distance": 250,
+      "sounds": [
+        {
+          "name": "sounds/shahed/shahed136_engine_end",
+          "volume": 10.0
+        }
+      ]
+    },
+    "fpv.launch_blast": {
+      "category": "neutral",
+      "max_distance": 220,
+      "sounds": [
+        {
+          "name": "sounds/shahed/launcher_blast",
+          "stream": false,
+          "volume": 1.0
+        }
+      ]
+    },
+    "fpv.rocket_launch": {
+      "category": "neutral",
+      "max_distance": 320,
+      "sounds": [
+        {
+          "name": "sounds/rocket/rocket_launch",
+          "stream": true,
+          "volume": 2.8
+        }
+      ]
+    },
+    "fpv.rocket_flight": {
+      "category": "neutral",
+      "max_distance": 320,
+      "sounds": [
+        {
+          "name": "sounds/rocket/rocket_flight",
+          "stream": true,
+          "volume": 7.5
+        }
+      ]
+    },
+    "fpv.rocket_impact": {
+      "category": "neutral",
+      "max_distance": 320,
+      "sounds": [
+        {
+          "name": "sounds/rocket/rocket_impact",
+          "stream": false,
+          "volume": 10.0
+        }
+      ]
+    },
+    "fpv.motorcycle_start": {
+      "category": "neutral",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/motorcycle/motorcycle_start",
+          "stream": true,
+          "volume": 1.0
+        }
+      ]
+    },
+    "fpv.motorcycle_loop": {
+      "category": "neutral",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/motorcycle/motorcycle_loop",
+          "stream": true,
+          "volume": 1.0
+        }
+      ]
+    },
+    "fpv.motorcycle_ignition": {
+      "category": "neutral",
+      "max_distance": 72,
+      "sounds": [
+        {
+          "name": "sounds/motorcycle/motorcycle_ignition",
+          "stream": false,
+          "volume": 1.0
+        }
+      ]
+    },
+    "fpv.motorcycle_engine_attached": {
+      "category": "neutral",
+      "max_distance": 72,
+      "sounds": [
+        {
+          "name": "sounds/motorcycle/motorcycle_engine_attached",
+          "stream": false,
+          "volume": 1.0
+        }
+      ]
+    }
+  }
+}

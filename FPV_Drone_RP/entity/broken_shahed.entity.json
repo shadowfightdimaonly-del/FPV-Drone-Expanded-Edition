@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "fpv:broken_shahed",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/broken_shahed"
+      },
+      "geometry": {
+        "default": "geometry.fpv_broken_shahed"
+      },
+      "animations": {
+        "fall": "animation.fpv_broken_shahed.fall"
+      },
+      "scripts": {
+        "animate": [
+          "fall"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "resource_pack_name": "fpv_drone",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "fpv_round_barbed_wire": {
+      "textures": "textures/blocks/round_barbed_wire"
+    },
+    "fpv_silo_constructor": {
+      "textures": "textures/blocks/silo_constructor"
+    },
+    "fpv_silo_control_panel": {
+      "textures": "textures/blocks/silo_control_panel"
+    },
+    "fpv_drone_rack": {
+      "textures": "textures/blocks/drone_rack"
+    },
+    "fpv_radar": {
+      "textures": "textures/blocks/radar"
+    },
+    "fpv_camp_constructor": {
+      "textures": "textures/blocks/camp_constructor"
+    },
+    "fpv_camp_panel": {
+      "textures": "textures/blocks/camp_panel"
+    },
+    "fpv_aa_battery": {
+      "textures": "textures/blocks/aa_battery"
+    },
+    "fpv_emp_generator": {
+      "textures": "textures/blocks/emp_generator"
+    },
+    "fpv_dome_generator": {
+      "textures": "textures/blocks/dome_generator"
+    },
+    "fpv_interceptor": {
+      "textures": "textures/blocks/interceptor"
+    },
+    "fpv_dome_glass": {
+      "textures": "textures/blocks/dome_glass"
+    }
+  }
+}

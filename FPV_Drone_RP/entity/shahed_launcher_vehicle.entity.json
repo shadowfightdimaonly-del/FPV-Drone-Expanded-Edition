@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "fpv:shahed_launcher_vehicle",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/shahed_launcher_vehicle"
+      },
+      "geometry": {
+        "default": "geometry.fpv_launcher_vehicle"
+      },
+      "render_controllers": [
+        "controller.render.fpv_launcher_vehicle"
+      ],
+      "animations": {
+        "aim": "animation.fpv_launcher_vehicle.aim"
+      },
+      "scripts": {
+        "animate": [
+          "aim"
+        ]
+      }
+    }
+  }
+}

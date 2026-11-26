@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "fpv:air_defense",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/air_defense"
+      },
+      "geometry": {
+        "default": "geometry.fpv_air_defense"
+      },
+      "animations": {
+        "radar": "animation.fpv_air_defense.radar"
+      },
+      "scripts": {
+        "animate": [
+          "radar"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.fpv_drone"
+      ]
+    }
+  }
+}

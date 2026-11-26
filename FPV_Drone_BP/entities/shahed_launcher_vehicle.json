@@ -1,0 +1,114 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "fpv:shahed_launcher_vehicle",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "properties": {
+        "fpv:tube_yaw": {
+          "type": "float",
+          "range": [
+            -180.0,
+            180.0
+          ],
+          "default": 0.0,
+          "client_sync": true
+        },
+        "fpv:tube_pitch": {
+          "type": "float",
+          "range": [
+            -10.0,
+            55.0
+          ],
+          "default": 0.0,
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "dead": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+    "components": {
+      "minecraft:health": {
+        "value": 40,
+        "max": 40
+      },
+      "minecraft:collision_box": {
+        "width": 3.4,
+        "height": 1.7
+      },
+      "minecraft:physics": {
+        "has_gravity": true,
+        "has_collision": true
+      },
+      "minecraft:rideable": {
+        "seat_count": 2,
+        "controlling_seat": 1,
+        "family_types": [
+          "player"
+        ],
+        "interact_text": "action.interact.ride.minecart",
+        "crouching_skip_interact": false,
+        "rider_can_interact": true,
+        "dismount_mode": "on_top_center",
+        "seats": [
+          {
+            "position": [
+              -0.55,
+              1.45,
+              0.0
+            ],
+            "third_person_camera_radius": 7.0
+          },
+          {
+            "position": [
+              0.18,
+              1.45,
+              0.0
+            ],
+            "third_person_camera_radius": 7.0
+          }
+        ]
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:type_family": {
+        "family": [
+          "fpv_launcher_vehicle",
+          "vehicle"
+        ]
+      },
+      "minecraft:inventory": {
+        "container_type": "horse",
+        "inventory_size": 20,
+        "private": true,
+        "restrict_to_owner": false
+      },
+      "minecraft:is_tamed": {},
+      "minecraft:movement": {
+        "value": 0.2
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:navigation.walk": {
+        "can_path_over_water": true,
+        "avoid_water": true,
+        "avoid_damage_blocks": true
+      },
+      "minecraft:input_ground_controlled": {}
+    },
+    "events": {
+      "fpv:despawn": {
+        "add": {
+          "component_groups": [
+            "dead"
+          ]
+        }
+      }
+    }
+  }
+}

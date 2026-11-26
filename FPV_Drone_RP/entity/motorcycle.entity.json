@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "fpv:motorcycle",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/motorcycle"
+      },
+      "geometry": {
+        "default": "geometry.fpv_motorcycle"
+      },
+      "render_controllers": [
+        "controller.render.fpv_motorcycle"
+      ]
+    }
+  }
+}

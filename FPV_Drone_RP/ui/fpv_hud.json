@@ -1,0 +1,108 @@
+{
+  "namespace": "fpv_hud",
+  "crosshair_image": {
+    "type": "image",
+    "texture": "textures/ui/fpv_crosshair",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "size": [101, 50],
+    "layer": 20
+  },
+  "rec_dot": {
+    "type": "label",
+    "text": "●",
+    "color": [1.0, 0.0, 0.0],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [12, 11],
+    "layer": 30,
+    "bindings": [
+      { "binding_name": "#hud_title_text_string" },
+      {
+        "binding_type": "view",
+        "source_property_name": "((#hud_title_text_string = 'fpv_hud_normal_on') or (#hud_title_text_string = 'fpv_hud_weak_on'))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "rec_text": {
+    "type": "label",
+    "text": "REC",
+    "color": [1.0, 0.0, 0.0],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [25, 11],
+    "layer": 30
+  },
+  "weak_signal": {
+    "type": "label",
+    "text": "fpv.hud.weak_signal",
+    "color": [1.0, 0.0, 0.0],
+    "font_size": "large",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "offset": [0, -32],
+    "layer": 40,
+    "bindings": [
+      { "binding_name": "#hud_title_text_string" },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#hud_title_text_string = 'fpv_hud_weak_on')",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "flight_overlay": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "bottom_right",
+    "size": ["100%", "100%"],
+    "layer": 200,
+    "bindings": [
+      { "binding_name": "#hud_title_text_string" },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not (#hud_title_text_string = ''))",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      { "crosshair@fpv_hud.crosshair_image": {} },
+      { "rec_dot@fpv_hud.rec_dot": {} },
+      { "rec_text@fpv_hud.rec_text": {} },
+      { "weak_signal@fpv_hud.weak_signal": {} }
+    ]
+  },
+  "flight_timer_text": {
+    "type": "label",
+    "$timer_text": "$actionbar_text",
+    "text": "$timer_text",
+    "color": [1.0, 1.0, 1.0],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [12, 25],
+    "layer": 230,
+    "visible": "(not ($timer_text = ''))"
+  },
+  "flight_timer_factory": {
+    "type": "panel",
+    "factory": {
+      "name": "hud_actionbar_text_factory",
+      "control_ids": {
+        "hud_actionbar_text": "flight_timer_text@fpv_hud.flight_timer_text"
+      }
+    }
+  },
+  "root_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          { "flight_timer_factory@fpv_hud.flight_timer_factory": {} },
+          { "flight_overlay@fpv_hud.flight_overlay": {} }
+        ]
+      }
+    ]
+  }
+}

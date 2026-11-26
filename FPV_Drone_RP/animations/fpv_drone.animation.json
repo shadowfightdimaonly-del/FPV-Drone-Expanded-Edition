@@ -1,0 +1,38 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.fpv_drone.rotors": {
+      "loop": true,
+      "bones": {
+        "fpv_rotor1": {
+          "rotation": [
+            0,
+            "query.anim_time * 3600",
+            0
+          ]
+        },
+        "fpv_rotor2": {
+          "rotation": [
+            0,
+            "-query.anim_time * 3600",
+            0
+          ]
+        },
+        "fpv_rotor3": {
+          "rotation": [
+            0,
+            "-query.anim_time * 3600",
+            0
+          ]
+        },
+        "fpv_rotor4": {
+          "rotation": [
+            0,
+            "query.anim_time * 3600",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

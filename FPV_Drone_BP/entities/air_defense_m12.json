@@ -1,0 +1,68 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "fpv:air_defense_m12",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "component_groups": {
+      "fpv:dead": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "fpv_air_defense_m12",
+          "mob"
+        ]
+      },
+      "minecraft:health": {
+        "value": 120,
+        "max": 120
+      },
+      "minecraft:collision_box": {
+        "width": 2.8,
+        "height": 2.8
+      },
+      "minecraft:physics": {
+        "has_gravity": true,
+        "has_collision": true
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:persistent": {},
+      "minecraft:nameable": {
+        "always_show": false,
+        "allow_name_tag_renaming": false
+      },
+      "minecraft:interact": {
+        "interactions": [
+          {
+            "interact_text": "action.interact.opencontainer",
+            "on_interact": {
+              "event": "fpv:open_interface",
+              "target": "self"
+            }
+          }
+        ]
+      }
+    },
+    "events": {
+      "fpv:despawn": {
+        "add": {
+          "component_groups": [
+            "fpv:dead"
+          ]
+        }
+      },
+      "fpv:open_interface": {}
+    }
+  }
+}

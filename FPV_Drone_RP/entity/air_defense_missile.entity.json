@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "fpv:air_defense_missile",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/launcher_rocket"
+      },
+      "geometry": {
+        "default": "geometry.fpv_launcher_rocket"
+      },
+      "render_controllers": [
+        "controller.render.fpv_drone"
+      ]
+    }
+  }
+}

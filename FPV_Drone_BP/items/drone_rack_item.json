@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "fpv:drone_rack_item",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "item.fpv:drone_rack_item.name"
+      },
+      "minecraft:icon": "fpv_drone_rack_item",
+      "minecraft:max_stack_size": 64,
+      "minecraft:block_placer": {
+        "block": "fpv:drone_rack"
+      }
+    }
+  }
+}

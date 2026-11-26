@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "fpv:shahed_black",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/shahed_136_black"
+      },
+      "geometry": {
+        "default": "geometry.shahed_136"
+      },
+      "animations": {
+        "propeller_spin": "animation.shahed_136.propeller_spin",
+        "flight_pitch": "animation.shahed_136.flight_pitch"
+      },
+      "scripts": {
+        "animate": [
+          "propeller_spin",
+          "flight_pitch"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

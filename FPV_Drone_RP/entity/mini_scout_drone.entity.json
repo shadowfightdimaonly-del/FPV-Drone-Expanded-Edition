@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "fpv:mini_scout_drone",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/mini_scout_drone"
+      },
+      "geometry": {
+        "default": "geometry.fpv_mini_scout"
+      },
+      "animations": {
+        "rotors": "animation.fpv_mini_scout.rotors"
+      },
+      "scripts": {
+        "animate": [
+          "rotors"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.fpv_drone"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.shahed_136.propeller_spin": {
+      "loop": true,
+      "bones": {
+        "bone7": {
+          "rotation": [
+            "query.anim_time * 3600",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.shahed_136.flight_pitch": {
+      "loop": true,
+      "bones": {
+        "bone": {
+          "rotation": [
+            "query.property('fpv:flight_pitch')",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

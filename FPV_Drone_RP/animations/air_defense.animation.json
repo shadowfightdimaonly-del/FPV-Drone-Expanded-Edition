@@ -1,0 +1,17 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.fpv_air_defense.radar": {
+      "loop": true,
+      "bones": {
+        "radar": {
+          "rotation": [
+            0,
+            "query.anim_time * 90",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

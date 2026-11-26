@@ -1,0 +1,64 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "FPV Drone BP",
+    "description": "FPV drone controller for Bedrock 1.21.131 — motorcycle update for Bedrock 1.21.131",
+    "uuid": "9addb818-0114-4e70-b6a3-646dcdabbf6a",
+    "version": [
+      5,
+      35,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      130
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "f0caeafc-32a0-40e2-b823-fcd032b58e95",
+      "version": [
+        5,
+        35,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "c3e1c5f1-7af1-4396-9b2b-9e92704d3e8c",
+      "version": [
+        5,
+        35,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "ef474ad6-3946-47a5-8563-e0e8f5aca8c0",
+      "version": [
+        5,
+        35,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Notion AI for Eathath"
+    ],
+    "product_type": "addon"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "namespace": "hud",
+  "hud_title_text": {
+    "bindings": [
+      { "binding_name": "#hud_title_text_string" },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not ((#hud_title_text_string = 'fpv_hud_normal_on') or (#hud_title_text_string = 'fpv_hud_normal_off') or (#hud_title_text_string = 'fpv_hud_weak_on') or (#hud_title_text_string = 'fpv_hud_weak_off')))",
+        "target_property_name": "#visible"
+      }
+    ]
+  }
+}

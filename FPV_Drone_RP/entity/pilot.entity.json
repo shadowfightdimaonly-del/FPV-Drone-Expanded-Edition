@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "fpv:pilot",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/fpv_pilot"
+      },
+      "geometry": {
+        "default": "geometry.fpv_pilot"
+      },
+      "render_controllers": [
+        "controller.render.fpv_pilot"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "fpv:drone",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/fpv_drone"
+      },
+      "geometry": {
+        "default": "geometry.fpv_drone"
+      },
+      "render_controllers": [
+        "controller.render.fpv_drone"
+      ],
+      "spawn_egg": {
+        "base_color": "#16191d",
+        "overlay_color": "#42a5f5"
+      },
+      "animations": {
+        "rotors": "animation.fpv_drone.rotors"
+      },
+      "scripts": {
+        "animate": [
+          "rotors"
+        ]
+      }
+    }
+  }
+}

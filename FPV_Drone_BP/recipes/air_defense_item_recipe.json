@@ -1,0 +1,37 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "fpv:air_defense_item_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "IRI",
+      "OSO",
+      "IBI"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_block"
+      },
+      "R": {
+        "item": "minecraft:redstone_block"
+      },
+      "O": {
+        "item": "minecraft:observer"
+      },
+      "S": {
+        "item": "minecraft:spyglass"
+      },
+      "B": {
+        "item": "minecraft:blast_furnace"
+      }
+    },
+    "result": {
+      "item": "fpv:air_defense_item",
+      "count": 1
+    }
+  }
+}

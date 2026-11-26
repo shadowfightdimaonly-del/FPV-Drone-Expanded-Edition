@@ -1,0 +1,87 @@
+{
+  "resource_pack_name": "fpv_drone",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "fpv_drone_controller": {
+      "textures": "textures/items/fpv_drone_controller"
+    },
+    "fpv_shahed_controller": {
+      "textures": "textures/items/fpv_shahed_controller"
+    },
+    "fpv_shahed_black_controller": {
+      "textures": "textures/items/fpv_shahed_black_controller"
+    },
+    "fpv_round_barbed_wire_item": {
+      "textures": "textures/items/fpv_round_barbed_wire"
+    },
+    "shahed_launcher_vehicle": {
+      "textures": "textures/items/shahed_launcher_vehicle"
+    },
+    "shahed_launch_console": {
+      "textures": "textures/items/shahed_launch_console"
+    },
+    "fpv_mini_scout_controller": {
+      "textures": "textures/items/fpv_mini_scout_controller"
+    },
+    "fpv_launcher_rocket_item": {
+      "textures": "textures/items/fpv_launcher_rocket_item"
+    },
+    "fpv_air_defense_item": {
+      "textures": "textures/items/fpv_air_defense_item"
+    },
+    "fpv_air_defense_missile_item": {
+      "textures": "textures/items/fpv_air_defense_missile_item"
+    },
+    "fpv_motorcycle": {
+      "textures": "textures/items/fpv_motorcycle"
+    },
+    "fpv_rocket_mini_item": {
+      "textures": "textures/items/fpv_rocket_mini_item"
+    },
+    "fpv_rocket_light_item": {
+      "textures": "textures/items/fpv_rocket_light_item"
+    },
+    "fpv_rocket_heavy_item": {
+      "textures": "textures/items/fpv_rocket_heavy_item"
+    },
+    "fpv_rocket_incendiary_item": {
+      "textures": "textures/items/fpv_rocket_incendiary_item"
+    },
+    "fpv_rocket_bunker_item": {
+      "textures": "textures/items/fpv_rocket_bunker_item"
+    },
+    "fpv_nuclear_warhead_item": {
+      "textures": "textures/items/fpv_nuclear_warhead_item"
+    },
+    "fpv_silo_constructor_item": {
+      "textures": "textures/blocks/silo_constructor"
+    },
+    "fpv_silo_control_panel_item": {
+      "textures": "textures/blocks/silo_control_panel"
+    },
+    "fpv_drone_rack_item": {
+      "textures": "textures/blocks/drone_rack"
+    },
+    "fpv_drone_monitor": {
+      "textures": "textures/items/fpv_drone_monitor"
+    },
+    "fpv_radar_item": {
+      "textures": "textures/items/fpv_radar_item"
+    },
+    "fpv_camp_constructor_item": {
+      "textures": "textures/blocks/camp_constructor"
+    },
+    "fpv_aa_battery_item": {
+      "textures": "textures/blocks/aa_battery"
+    },
+    "fpv_emp_generator_item": {
+      "textures": "textures/blocks/emp_generator"
+    },
+    "fpv_dome_generator_item": {
+      "textures": "textures/blocks/dome_generator"
+    },
+    "fpv_interceptor_item": {
+      "textures": "textures/blocks/interceptor"
+    }
+  }
+}

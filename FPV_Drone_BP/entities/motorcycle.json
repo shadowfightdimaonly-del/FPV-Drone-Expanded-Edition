@@ -1,0 +1,97 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "fpv:motorcycle",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "component_groups": {
+      "dead": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+    "components": {
+      "minecraft:health": {
+        "value": 30,
+        "max": 30
+      },
+      "minecraft:collision_box": {
+        "width": 0.78,
+        "height": 1.35
+      },
+      "minecraft:physics": {
+        "has_gravity": true,
+        "has_collision": true
+      },
+      "minecraft:rideable": {
+        "seat_count": 2,
+        "controlling_seat": 0,
+        "family_types": [
+          "player"
+        ],
+        "interact_text": "action.interact.ride.horse",
+        "crouching_skip_interact": false,
+        "rider_can_interact": true,
+        "dismount_mode": "on_top_center",
+        "seats": [
+          {
+            "position": [
+              0.0,
+              1.12,
+              -0.22
+            ],
+            "third_person_camera_radius": 4.2,
+            "rotate_rider_by": 0
+          },
+          {
+            "position": [
+              0.0,
+              1.16,
+              0.68
+            ],
+            "third_person_camera_radius": 4.2,
+            "rotate_rider_by": 0
+          }
+        ]
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:type_family": {
+        "family": [
+          "fpv_motorcycle",
+          "vehicle"
+        ]
+      },
+      "minecraft:movement": {
+        "value": 0.34
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:navigation.walk": {
+        "can_path_over_water": false,
+        "avoid_water": true,
+        "avoid_damage_blocks": true
+      },
+      "minecraft:input_ground_controlled": {},
+      "minecraft:jump.static": {},
+      "minecraft:is_tamed": {},
+      "minecraft:can_power_jump": {},
+      "minecraft:variable_max_auto_step": {
+        "base_value": 1.01,
+        "controlled_value": 1.01,
+        "jump_prevented_value": 1.01
+      }
+    },
+    "events": {
+      "fpv:despawn": {
+        "add": {
+          "component_groups": [
+            "dead"
+          ]
+        }
+      }
+    }
+  }
+}

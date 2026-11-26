@@ -1,0 +1,54 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "fpv:broken_shahed",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "component_groups": {
+      "fpv:dead": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "fpv_wreck",
+          "projectile"
+        ]
+      },
+      "minecraft:health": {
+        "value": 1,
+        "max": 1
+      },
+      "minecraft:collision_box": {
+        "width": 2.2,
+        "height": 0.8
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:persistent": {},
+      "minecraft:tick_world": {
+        "distance_to_players": 128,
+        "never_despawn": true,
+        "radius": 2
+      }
+    },
+    "events": {
+      "fpv:despawn": {
+        "add": {
+          "component_groups": [
+            "fpv:dead"
+          ]
+        }
+      }
+    }
+  }
+}

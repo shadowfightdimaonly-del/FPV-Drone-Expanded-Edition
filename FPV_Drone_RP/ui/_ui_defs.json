@@ -1,0 +1,6 @@
+{
+  "ui_defs": [
+    "ui/fpv_hud.json",
+    "ui/hud_screen.json"
+  ]
+}
